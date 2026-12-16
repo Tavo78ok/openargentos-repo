@@ -1,0 +1,16 @@
+Package: argent-bitacora
+Version: 1.2.2
+Architecture: all
+Maintainer: OpenArgentOS <soporte@openargentos.com>
+Depends: python3, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, systemd, polkitd, pkexec
+Filename: pool/main/argent-bitacora_1.2.2_all.deb
+Size: 6480
+MD5sum: fdf8ace6dab29a8e3fc1d60d01283f35
+SHA1: 6b9141cfc8c4b862a9c55ccedff740bfb7a48896
+SHA256: 43711b4e8c96c8fee0b82712da61b11a6e4308933489e7e950fe36d6ab1afe77
+Section: utils
+Priority: optional
+Description: Control de logs del sistema para OpenArgentOS
+ Una interfaz gráfica ligera basada en GTK4 y Libadwaita para visualizar,
+ buscar y limpiar los registros de systemd (journalctl).
+
