@@ -44,6 +44,7 @@ sudo apt update && sudo apt upgrade
 ```
 ## 🔐 Seguridad y firma GPG
 Todos los índices (InRelease y Release.gpg) están firmados con la clave privada del repositorio. 
+
 La clave pública se distribuye en public.key y se instala en /usr/share/keyrings/openargentos.gpg.
 
 Podés verificar la clave instalada con:
@@ -60,8 +61,9 @@ Arquitectura: amd64.
 Dependencias: las aplicaciones declaran sus dependencias (Python 3, GTK 4, Libadwaita, Polkit, etc.) y apt las resuelve automáticamente desde los repositorios oficiales de Debian.
 
 Permisos de logs (Argent Bitácora): si la app muestra "Sin permisos", podés otorgarlos desde la propia aplicación con el botón Otorgar permisos (requiere reiniciar sesión) o ejecutando:
-
+```bash
 sudo usermod -aG adm,systemd-journal $USER
+```
 
 ## 🗑️ Cómo quitar el repositorio
 Si alguna vez querés dejar de usar el repositorio:
