@@ -26,7 +26,9 @@ A partir de ese momento, podés instalar o actualizar cualquier app del reposito
 ## 📲 Aplicaciones disponibles
 
 . Paquete: argent-bitacora
+
 . Descripción: Control y gestión de logs del sistema (systemd / journalctl) con visor, filtros, búsqueda, exportación y limpieza guiada
+
 . Instalación:
 
 ```bash
