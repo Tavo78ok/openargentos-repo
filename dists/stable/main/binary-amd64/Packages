@@ -236,6 +236,30 @@ Description: Gestor visual de repositorios externos para ArgentOS
  habilitado un repositorio, permite buscar e instalar paquetes
  directamente desde la misma interfaz con apt-get.
 
+Package: argos-sd-unlocker
+Version: 1.2.0
+Architecture: all
+Maintainer: Andrés <io.openargos@github>
+Depends: policykit-1 | polkitd, python3 (>= 3.8), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, util-linux, e2fsprogs, dosfstools, ntfs-3g
+Filename: pool/main/argos-sd-unlocker_1.2.0_all.deb
+Size: 7306
+MD5sum: f65e1866d5201e7ddf59fe24547cf9c4
+SHA1: 053d95701077e95589f251efc0ff6d2d32278982
+SHA256: 15ebbc843f7c59f572320db7576a87094a848f192811342e8ed5afbd57cbdb1e
+Section: utils
+Priority: optional
+Homepage: https://github.com/Tavo78ok
+Description: ArgOS SD Unlocker - Gestión de tarjetas SD
+ Herramienta GTK4/libadwaita para desbloquear, formatear
+ y reparar tarjetas SD en Linux. Parte del ecosistema ArgOS.
+ .
+ Funciones:
+  - Detección automática de dispositivos removibles
+  - Verificación del estado de bloqueo (blockdev)
+  - Desbloqueo lógico (setrw)
+  - Formateo FAT32 / NTFS / EXT4
+  - Reparación con fsck
+
 Package: grabador-openargentos
 Version: 1.1.0
 Architecture: all
