@@ -1,3 +1,18 @@
+Package: argen-code
+Version: 0.2.3
+Architecture: all
+Maintainer: Open Argentos <soporte@openargentos.org>
+Depends: python3, python3-gi, gir1.2-gtksource-5, libgtksourceview-5-0, libadwaita-1-0, gir1.2-adw-1, gir1.2-gtk-4.0
+Filename: pool/main/argen-code_0.2.3_all.deb
+Size: 12196
+MD5sum: a9063c9ce36465c7e82d7413e2abd59e
+SHA1: 192225ace6aadd4926e94b210360ca5dba62f380
+SHA256: e4aad317d8b0bdc6651ecc94941fc9ed50c530dcbedce93a0a669c8419e256bb
+Section: editors
+Priority: optional
+Description: Editor de código premium y liviano para Open Argentos.
+ Desarrollado en GTK4, Libadwaita y GtkSourceView 5.
+
 Package: argent-bitacora
 Version: 1.2.2
 Architecture: all
@@ -13,4 +28,483 @@ Priority: optional
 Description: Control de logs del sistema para OpenArgentOS
  Una interfaz gráfica ligera basada en GTK4 y Libadwaita para visualizar,
  buscar y limpiar los registros de systemd (journalctl).
+
+Package: argent-media-converter
+Version: 2.1.4-1
+Architecture: all
+Maintainer: Tavo78ok <tavo78ok@users.noreply.github.com>
+Depends: python3, python3-gi, python3-gi-cairo, gir1.2-gtk-4.0, gir1.2-adw-1, ffmpeg
+Recommends: mesa-va-drivers | intel-media-va-driver
+Filename: pool/main/argent-media-converter_2.1.4-1_all.deb
+Size: 16688
+MD5sum: 9124f2a4c4ba5b69d056b905498265e5
+SHA1: dddf1777467905148a0d138e0bb9a97c6b32e652
+SHA256: 01bb5d936e17e81a2481caf12065d0c118a417ad87d8b02baf951b1a7a08dcb2
+Section: video
+Priority: optional
+Homepage: https://github.com/Tavo78ok/argent-media-converter
+Description: Modern GTK4 media converter with hardware encoders
+ Argent Media Converter is a clean GTK4 + Libadwaita frontend for FFmpeg.
+ Convert audio and video with batch support, filters and real hardware
+ encoders: NVIDIA NVENC, VAAPI (Intel/AMD) and Intel Quick Sync (QSV).
+
+Package: argent-media-downloader
+Version: 3.9
+Architecture: all
+Maintainer: ArgentMediaDownloader <Tavo78ok>
+Depends: python3, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, ffmpeg
+Filename: pool/main/argent-media-downloader_3.9_all.deb
+Size: 11392
+MD5sum: c44b1dba7e3c501417a58a746bffae2e
+SHA1: 9d946659e6331921a306f77996322f52358d5f69
+SHA256: 4b4a45d5053550c19790c24bab3fb3a45607b759d61524ddf875d3dcd08d338b
+Section: utils
+Priority: optional
+Description: Argent Media Downloader: descargador de audio y video (GTK4 / libadwaita)
+ Parte del ecosistema Argent Apps de OpenArgentOS.
+
+Package: argent-multimedia-player
+Version: 1.5.1
+Architecture: all
+Maintainer: Tavo <tavopc@openargentos.local>
+Installed-Size: 328
+Depends: python3:any,
+ python3-gi,
+ gir1.2-gtk-4.0,
+ gir1.2-adw-1,
+ gir1.2-gstreamer-1.0,
+ gir1.2-gst-plugins-base-1.0,
+ gstreamer1.0-plugins-base,
+ gstreamer1.0-plugins-good,
+ gstreamer1.0-gtk4
+Recommends: gstreamer1.0-plugins-bad,
+ gstreamer1.0-plugins-ugly,
+ gstreamer1.0-libav,
+ python3-mutagen,
+ mpv,
+ yt-dlp,
+ desktop-file-utils
+Suggests: fonts-noto-color-emoji
+Filename: pool/main/argent-multimedia-player_1.5.1_all.deb
+Size: 89836
+MD5sum: 80aa109364f167a9ce5deb370643ba6a
+SHA1: e14e201da62c2497e6211bcd4f0f1afa842481df
+SHA256: eed21803d2ce425417cc4ccc4b6b316c8f0ceb0a332c910773a0257c3de5e5f0
+Section: sound
+Priority: optional
+Description: Argent Multimedia Player — reproductor multimedia GTK4
+ Reproductor multimedia todo-en-uno construido sobre GTK4, Libadwaita,
+ GStreamer, y con integración nativa para buscar y reproducir contenido
+ de YouTube usando yt-dlp y mpv.
+ .
+ Características principales:
+  * Biblioteca local de audio y video con metadata (mutagen)
+  * IPTV / Listas M3U y M3U8 (HLS)
+  * Buscador nativo de YouTube con miniaturas y soporte de mpv
+  * Equalizador de 10 bandas con presets
+  * Límite de calidad configurable para YouTube (720p, 1080p, etc.)
+  * Control de salvapantallas durante la reproducción
+  * Recuperación automática de video (fallback a mpv si GStreamer falla)
+
+Package: argent-music-player
+Version: 1.1.3
+Architecture: all
+Maintainer: Andrés <andres@localhost>
+Installed-Size: 232
+Depends: python3 (>= 3.10),
+         python3-gi,
+         python3-gi-cairo,
+         gir1.2-gtk-4.0,
+         gir1.2-adw-1,
+         gir1.2-gstreamer-1.0,
+         gstreamer1.0-plugins-base,
+         gstreamer1.0-plugins-good,
+         gstreamer1.0-plugins-ugly,
+         gstreamer1.0-libav,
+         python3-mutagen
+Recommends: gstreamer1.0-plugins-bad
+Filename: pool/main/argent-music-player_1.1.3_all.deb
+Size: 57988
+MD5sum: 77e1ae2d4f438483c58a074ebdabef04
+SHA1: ecfd2c308ae5907bb0bb2b2f4eb314aa84eec122
+SHA256: 2eb71f58478c6bb6c523a1be6b4ef1f17c6a7456169aa5e925881a3423537b32
+Section: sound
+Priority: optional
+Description: Argent Music Player
+ Reproductor de música local con soporte para MP3, FLAC, OGG,
+ Opus, M4A y más formatos.
+ .
+ Funciones: ecualizador 10 bandas, fundido entre canciones,
+ colas múltiples, editor de etiquetas, letras LRC sincronizadas,
+ color dinámico de portada, vista de carpetas, listas M3U,
+ mini reproductor flotante e integración MPRIS2.
+
+Package: argent-notas
+Version: 1.0.0
+Architecture: all
+Maintainer: OpenArgentOS <soporte@openargent.os>
+Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1 (>= 1.4)
+Filename: pool/main/argent-notas_1.0.0_all.deb
+Size: 9444
+MD5sum: 9b3072c2c981039da9ae3c65cd241aac
+SHA1: 9a2d552b50c63494ca85175c6955767467916069
+SHA256: acfa87b396244e3c1c3f03e1e07fb1f09763e00281f127e2925c34c11f8c6030
+Section: utils
+Priority: optional
+Description: Notas locales con cuadernos y colores para OpenArgentOS
+ Aplicación de notas rápidas desarrollada en Python con GTK4 y Libadwaita.
+ Permite organizar notas en cuadernos, fijarlas, filtrarlas por color
+ y ordenarlas alfabéticamente o por fecha.
+
+Package: argent-opendash
+Version: 3.1.3
+Architecture: all
+Maintainer: Tavo (Tavo78ok) <tavo78ok@github.com>
+Depends: python3 (>= 3.8), python3-gi, python3-gi-cairo, gir1.2-gtk-4.0, gir1.2-adw-1, python3-pip
+Filename: pool/main/argent-opendash_3.1.3_all.deb
+Size: 33920
+MD5sum: 9c470ea198de9415f0e091111ed67c37
+SHA1: d8ff919aec0be894b4edc0d82b2011508bb34ba2
+SHA256: 20b8ca86c7c7aec6a778b425488a89d7724577b1e74674c2c9e32a153d1ab925
+Section: utils
+Priority: optional
+Homepage: https://github.com/Tavo78ok/Argent-Opendash-Gtk4-libadwaita
+Description: Argent Opendash Gtk4 libadwaita v3.1.3
+ Dashboard GTK4 + libadwaita. Sin freezes en XFCE ni Cinnamon.
+ Temperatura desde sysfs. Deteccion automatica del entorno.
+
+Package: argent-opendash-qt5
+Version: 3.1
+Architecture: all
+Maintainer: Tavo (Tavo78ok) <tavo78ok@github.com>
+Depends: python3 (>= 3.8), python3-pyqt5, python3-pip
+Filename: pool/main/argent-opendash-qt5_3.1_all.deb
+Size: 33948
+MD5sum: 83accd75da15d8951313397e3cafadc7
+SHA1: 2ef612962eae35926630c50b7614eb09f11dbb67
+SHA256: 26b7833a6ddc537457c3a556eadff120c72cbc5afae3d1e41e77226f0b1fe1af
+Section: utils
+Priority: optional
+Homepage: https://github.com/Tavo78ok/Argent-Opendash-Gtk4-libadwaita
+Description: Argent Opendash Qt5 v3.1 - Cinnamon Edition
+ Version Qt5 de Argent Opendash, disenada para Cinnamon y cualquier
+ entorno de escritorio. Motor Qt5 independiente del compositor Muffin,
+ sin conflictos GL, sin freezes. Mismas 7 pestanas que la version GTK4:
+ Dashboard, Monitor, Gamer, Software APT+Flatpak, Inicio,
+ Servicios systemd y Controles con TRIM SSD.
+
+Package: argent-video
+Version: 1.4
+Architecture: all
+Maintainer: Tavo (Tavo78ok) <tavo78ok@github.com>
+Depends: python3 (>= 3.11), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, python3-gst-1.0, gstreamer1.0-gtk4, gstreamer1.0-plugins-good, gstreamer1.0-plugins-bad, gstreamer1.0-libav
+Recommends: yt-dlp, gstreamer1.0-plugins-ugly, gstreamer1.0-gl
+Filename: pool/main/argent-video_1.4_all.deb
+Size: 83788
+MD5sum: 0aeebe018890105a148b5825ee806483
+SHA1: 27bab8a17a737146d25becb5e5637a4a1383b9e8
+SHA256: bcc757869149fa3f1bfcea5dabb8ef13ac6eebcc68be97a10d64115baac3fb06
+Section: video
+Priority: optional
+Homepage: https://github.com/Tavo78ok
+Description: Argent Video v1.4 - Reproductor moderno GTK4/libadwaita
+ Reproductor de video para Debian con interfaz libadwaita.
+ Reproduce archivos locales, URLs directas, HLS/DASH (m3u8/mpd)
+ y contenido de YouTube en línea usando yt-dlp.
+ Incluye historial, favoritos, pantalla completa y atajos de teclado.
+
+Package: argentos-extrepo-manager
+Version: 1.2.1
+Architecture: all
+Maintainer: ArgentOS Team <el-tavo78@hotmail.com>
+Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, extrepo, polkitd | policykit-1
+Recommends: extrepo-offline-data, apt (>= 1.4)
+Filename: pool/main/argentos-extrepo-manager_1.2.1_all.deb
+Size: 11632
+MD5sum: adbde5a6826625b18175f5f56e39222c
+SHA1: 31a9924b2c57cc092e24a25f0ec786c1fa7273fd
+SHA256: f181996abcebd7c2435ef0fdf43000a45a21572046192586b1f3e890461e640d
+Section: admin
+Priority: optional
+Homepage: https://github.com/Tavo78ok/argentos-extrepo-manager
+Description: Gestor visual de repositorios externos para ArgentOS
+ ArgentOS Extrepo Manager proporciona una interfaz gráfica GTK4/libadwaita
+ para gestionar repositorios APT externos mediante extrepo.
+ .
+ Permite buscar, habilitar, deshabilitar y actualizar repositorios
+ de terceros de forma segura usando autenticación polkit. Una vez
+ habilitado un repositorio, permite buscar e instalar paquetes
+ directamente desde la misma interfaz con apt-get.
+
+Package: ddcopy
+Version: 0.3.3
+Architecture: all
+Maintainer: Ken Dotson <lxgator@gmail.com>
+Installed-Size: 197
+Depends: python3, gir1.2-xapp-1.0, gir1.2-udisks-2.0, udev, python3-parted, ntfs-3g, udisks2, libpolkit-gobject-1-0, libpolkit-agent-1-0, wodim, yad, syslinux
+Filename: pool/main/ddcopy-0.3.3-all.deb
+Size: 99588
+MD5sum: cb77e9e24e1acf52449dfc78f93c2e3a
+SHA1: c18c9737984f8f85cf00231d14e232836d7ad707
+SHA256: 43b804d4cac751123d67cf0d377761fde37d78c5ccfc79b6a083202b7fe09080
+Section: Utilities
+Priority: extra
+Description: ddCopy
+ ddCopy writes bootable iso image files to a USB key or DVD
+ ddCopy formats ext4, ntfs, fat32, exfat and writes zero's
+ to a USB key
+
+Package: forja
+Version: 1.0.0
+Architecture: all
+Maintainer: Forja <forja@local>
+Depends: python3 (>= 3.10), python3-gi, python3-gi-cairo, gir1.2-gtk-4.0, gir1.2-adw-1, ffmpeg
+Recommends: desktop-file-utils
+Filename: pool/main/forja_1.0.0_all.deb
+Size: 11140
+MD5sum: 5e4329879b8497b57c294b872b46d0b1
+SHA1: 53bba5c7b769d213729a9874237ca4190fb01fdb
+SHA256: f5a8d033341dfee097d3e6dd654823e38fc88e622ef248bc1d5a30f3ec0c6202
+Section: video
+Priority: optional
+Homepage: https://forja.app
+Description: Conversor de audio y vídeo con FFmpeg
+ Forja es una aplicación GTK 4 / libadwaita para convertir
+ formatos de audio y vídeo usando FFmpeg. Incluye cola, recorte
+ y carpeta de destino. El paquete .deb es Architecture: all.
+
+Package: grabador-openargentos
+Version: 1.1.0
+Architecture: all
+Maintainer: OpenArgentOS <openargentos@local>
+Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, ffmpeg
+Recommends: gir1.2-ayatanaappindicator3-0.1, libayatana-appindicator3-1
+Filename: pool/main/grabador-openargentos_1.1.0_all.deb
+Size: 10392
+MD5sum: eae55d8d4a1ecdc4eb3d8dd0051326fe
+SHA1: 9bb0d2915c110d24a95363e93fd99856c2705728
+SHA256: 6c1836a82b4fcf0b8699ed249dd6c8a45e27796c299c48dd5041c4edcbfed5fc
+Section: utils
+Priority: optional
+Homepage: https://github.com/OpenArgentOS/grabador-openargentos
+Description: Grabador de pantalla para OpenArgentOS
+ Aplicacion GTK4 + libadwaita para capturar pantalla y grabar video
+ con ffmpeg (x11grab). Incluye cuenta regresiva, temas claro/oscuro,
+ icono de bandeja y controles MPRIS.
+
+Package: kisel
+Version: 1.3.5
+Architecture: amd64
+Maintainer: Seined Koda <seinedk@gmail.com>
+Installed-Size: 1117
+Depends: libqt6widgets6, icoutils, python3
+Recommends: mangohud
+Suggests: winetricks, obs-vkcapture
+Filename: pool/main/kisel-1.3.5-x86_64.deb
+Size: 642750
+MD5sum: 01cf3307bbd6f4ff42b4e357e7f13754
+SHA1: bc1ecb05d5bd777a790b616f242aa16b615a1440
+SHA256: 1b9f3fb177ecaed20c01cadebb2539bd1e2459b4d5b5780ef606a33ad2976e8d
+Section: utils
+Priority: optional
+Homepage: https://github.com/seinedkoda/kisel
+Description: Efficient launch of Windows programs
+
+Package: lumen
+Version: 0.3.1
+Architecture: amd64
+Maintainer: Lumen contributors <noreply@example.com>
+Depends: python3 (>= 3.11), python3-gi, python3-pkg-resources, gir1.2-gtk-4.0, libgtk-4-1 (>= 4.12), gir1.2-adw-1 (>= 1.4), libadwaita-1-0 (>= 1.4), mpv (>= 0.36), libmpv2 (>= 0.36)
+Recommends: python3-mpv, python3-dbus, libavcodec59 | libavcodec60 | libavcodec61, libavformat59 | libavformat60 | libavformat61, libva-driver-all | libva-intel-driver | libva-nvidia-driver | mesa-va-drivers, vdpau-driver-all | mesa-vdpau-drivers, yt-dlp, libsoup-3.0-0
+Suggests: pipewire, pipewire-pulse
+Filename: pool/main/lumen_0.3.1_amd64.deb
+Size: 32228
+MD5sum: 3041d8ae9feb86c951ea1a8ccdc13e38
+SHA1: ffbc1389bbcdcaf9a2a77203e0ddb82c8875c626
+SHA256: 86f2dedc497bf97f2ee1b0d5195b5cc17eda064ab957c43227500d688896049e
+Section: video
+Priority: optional
+Homepage: https://example.com/lumen
+Description: Lumen — modern multimedia player for Linux
+ Lumen is a lightweight, fast multimedia player for Linux inspired by
+ Windows 11's Fluent design. Built on Python 3 + GTK 4 + libadwaita +
+ python-mpv, it supports local files (mp4, mkv, webm, mp3, flac, …) and
+ streaming protocols (HLS, DASH, plain HTTP) with hardware-accelerated
+ decoding via VAAPI / Vulkan.
+ .
+ Features:
+  - Fluent 2-inspired UI via libadwaita (Adw.OverlaySplitView,
+    Mica-style surfaces, adaptive Sidebar)
+  - Automatic light/dark theme via libadwaita + CSS @media query
+  - Now-playing card wrapped in Adw.Clamp (responsive max width)
+  - Local file playback (mp4, mkv, webm, mp3, flac, wav, ogg, opus, …)
+  - Streaming (HLS m3u8, DASH m3u, plain HTTP)
+  - Hardware decoding via VAAPI / Vulkan (mpv)
+  - MPRIS D-Bus service for keyboard media keys, Bluetooth
+    headphones, GNOME Shell / KDE Plasma media controls
+  - Drag & drop, playlist with auto-advance and state persistence
+  - Keyboard shortcuts (Space, ←/→, ↑/↓, M, F, F9)
+
+Package: openargentos-usb-studio
+Version: 1.1.2
+Architecture: all
+Maintainer: OpenArgentOS <soporte@openargentos.org>
+Installed-Size: 132
+Depends: python3 (>= 3.10),
+         python3-gi,
+         gir1.2-gtk-4.0,
+         gir1.2-adw-1,
+         parted,
+         dosfstools,
+         util-linux,
+         pkexec | polkitd | policykit-1
+Recommends: ntfs-3g, exfatprogs, e2fsprogs
+Filename: pool/main/openargentos-usb-studio_1.1.2_all.deb
+Size: 12064
+MD5sum: d561326578cd7a6c7a4d3060b95f8fa0
+SHA1: 7971b05cfaf73f287ec29984ad58e949722e2922
+SHA256: c53ae253ed327239ea7b30e06ac58f117d4b8f0421116c9a6c443a67f0a39762
+Section: utils
+Priority: optional
+Description: Herramienta gráfica para grabar ISO, formatear y reparar pendrives USB
+ Herramienta gráfica (GTK4 + libadwaita) para:
+  - Grabar imágenes ISO en pendrives con progreso y checksum
+  - Formatear USB (FAT32, NTFS, exFAT, EXT4) con MBR o GPT
+  - Reparar pendrives con firmas o tablas corruptas
+
+Package: openargentos-welcome
+Version: 1.1.16
+Architecture: all
+Maintainer: Gustavo Cuevas <eltavo1978@gmail.com>
+Depends: python3, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, xdotool
+Recommends: gsmartcontrol | gnome-disks, smartmontools, inxi
+Filename: pool/main/openargentos-welcome_1.1.16_all.deb
+Size: 9660
+MD5sum: b75e921d38708ae1dd1f050337b8f134
+SHA1: d337a148a50979043fa9f53e52b821d12cf13794
+SHA256: 435aaff8e27fb1d2bb23a5159ce59a520efe1ab3b303500312221b03ee239e4b
+Section: utils
+Priority: optional
+Homepage: https://tavo78ok.github.io/OpenArgentOS-Cinnamon-y-Xfce/
+Description: Centro de bienvenida y configuracion inicial para OpenArgentOS
+ Aplicacion GTK4/Libadwaita que guia al usuario en los primeros pasos
+ del sistema: idioma, actualizaciones, codecs, diagnostico de discos,
+ seguridad, gaming y acceso a los repositorios del proyecto.
+
+Package: photo-suite
+Version: 0.9.15
+Architecture: amd64
+Maintainer: eolix
+Installed-Size: 87971
+Depends: libcups2, libwebkit2gtk-4.1-0, libgtk-3-0
+Filename: pool/main/PhotoSuite_0.9.15_amd64.deb
+Size: 71656466
+MD5sum: 281df29a94c2c4b8c8675cb5b9c578ec
+SHA1: 6eaccb4493c96d4c488f0abd66021c4b91aa75db
+SHA256: b92762970f3ab5da72cb676e87760e4385edbcaaa076827dab4b3ea41192c645
+Priority: optional
+Description: PhotoSuite - Advanced Image Editor
+ (none)
+
+Package: rsgain-gui
+Version: 1.2.1
+Architecture: all
+Maintainer: Tavo78ok <tavo78ok@users.noreply.github.com>
+Installed-Size: 112
+Depends: python3 (>= 3.10),
+         python3-gi,
+         gir1.2-gtk-4.0,
+         gir1.2-adw-1,
+         rsgain
+Recommends: gnome-shell | gnome-session
+Filename: pool/main/rsgain-gui_1.2.1_all.deb
+Size: 13296
+MD5sum: 01b414c629381e086764bcba48d59650
+SHA1: daeef9124066f608c13a3411ddf905eaa05a9c20
+SHA256: 5a90756f5f579519f1b989b84de4cd449bd33ecac5056a09d8499367d3a57e91
+Section: sound
+Priority: optional
+Homepage: https://github.com/Tavo78ok/rsgain-gui
+Description: Interfaz gráfica para rsgain (ReplayGain 2.0)
+ Normaliza el volumen de tu biblioteca musical mediante ReplayGain 2.0.
+ Ofrece modo álbum automático (easy) y modo pista a pista (custom),
+ perfiles de configuración, presets de sonoridad (EBU R128, rsgain,
+ streaming) y prevención de clipping.
+
+Package: rustdesk
+Version: 1.5.0
+Architecture: amd64
+Maintainer: rustdesk <info@rustdesk.com>
+Depends: libgtk-3-0t64 | libgtk-3-0, libxcb-randr0, libxdo3 | libxdo4, libxfixes3, libxcb-shape0, libxcb-xfixes0, libasound2t64 | libasound2, libsystemd0, curl, libva2, libva-drm2, libva-x11-2, libgstreamer-plugins-base1.0-0, gstreamer1.0-pipewire
+Recommends: libayatana-appindicator3-1
+Filename: pool/main/rustdesk-1.5.0-x86_64.deb
+Size: 24940796
+MD5sum: 106b0e89489b5dac583921b7d9db6f5a
+SHA1: 3adeca1f66e5c246ce464d1874653a879facd003
+SHA256: 4e2b9701d25a7ef373f3d09bda584a37d6902f97a6ab15f2e86d4a5783e2a0ec
+Section: net
+Priority: optional
+Homepage: https://rustdesk.com
+Description: A remote control software.
+
+Package: smartcontrol
+Version: 1.0.0
+Architecture: amd64
+Maintainer: OpenArgentOS <dev@openargentos.local>
+Installed-Size: 180
+Depends: python3, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, smartmontools, pkexec
+Filename: pool/main/smartcontrol_1.0.0_amd64.deb
+Size: 30268
+MD5sum: 5a096cd1bdcdcda387fff0fe3d21e0d3
+SHA1: b17a3716c89f4272fc3e26fb580d0c6cc2357454
+SHA256: ddd3931269dd3eee4eb32779e5e62d5cff085d9593bfa1e0aae7039d7c08194a
+Section: utils
+Priority: optional
+Homepage: https://openargentos.local
+Description: Monitor SMART de discos (GTK4)
+ Smart Control permite consultar el estado de salud SMART de discos
+ duros, SSD y NVMe desde una interfaz nativa GTK4/Libadwaita.
+ Detecta automáticamente el tipo de dispositivo y soporta tests
+ cortos de diagnóstico.
+
+Package: webapp-manager
+Version: 1.4.3
+Architecture: all
+Maintainer: Linux Mint <root@linuxmint.com>
+Installed-Size: 5661
+Depends: gir1.2-xapp-1.0 (>= 1.4), python3, python3-gi, python3-bs4, python3-configobj, python3-pil, python3-setproctitle, python3-tldextract, xapps-common, dconf-gsettings-backend | gsettings-backend
+Filename: pool/main/webapp-manager_1.4.3_all.deb
+Size: 71144
+MD5sum: 222181e95c8a6d954907cf71944dbeba
+SHA1: c70dc85e7d5a5ccb3c665f3393a6f5d5344b08cd
+SHA256: 11f06e495c41d959cef101e2b946d72bb417fe369c19d9fd6495dff3de8dff4b
+Section: admin
+Priority: optional
+Description: Web Application Manager
+ Launch websites as if they were apps.
+
+Package: winegui
+Version: 3.0.1
+Architecture: amd64
+Maintainer: Melroy van den Berg <melroy@melroy.org>
+Installed-Size: 1691
+Depends: libgtkmm-4.0-0, cabextract, unzip, p7zip, wget, zenity
+Suggests: libvulkan1, libvulkan1:i386, mesa-vulkan-drivers, mesa-vulkan-drivers:i386
+Filename: pool/main/WineGUI-v3.0.1-trixie.deb
+Size: 719992
+MD5sum: 62dec72b1a1b49208be27a126378eb1a
+SHA1: e0c5021d7f3c634b0968de8bf8a24c1bcad65d4f
+SHA256: 497652f77e69dd4e5e1e7d11d0ee1581d03d6b468f8b0bec5bb9356cdf26c678
+Section: utils
+Priority: optional
+Homepage: https://winegui.melroy.org
+Description: WineGUI is a user-friendly WINE graphical interface
+ WineGUI is a friendly interface for Wine. Allowing you to easily manage your Wine machines/bottles.
+ .
+ WineGUI contains many features and conveniences, including but not limited to:
+ easy step-by-step wizard for creating a new machine, built-in application list, editing machines and configure your machine with a single click.
+ .
+ Plus so much more!
+ .
+ Code archive at: https://gitlab.melroy.org/melroy/winegui.
 
