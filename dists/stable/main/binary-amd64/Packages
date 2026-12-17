@@ -260,6 +260,35 @@ Description: ArgOS SD Unlocker - Gestión de tarjetas SD
   - Formateo FAT32 / NTFS / EXT4
   - Reparación con fsck
 
+Package: argos-usb-repair
+Version: 1.0.0
+Architecture: all
+Maintainer: Andrés <tavo78ok@github>
+Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1,
+ util-linux, e2fsprogs, dosfstools
+Recommends: exfatprogs, ntfs-3g, hdparm, smartmontools
+Filename: pool/main/argos-usb-repair_1.0.0_all.deb
+Size: 9668
+MD5sum: 0a8a5b173bc93462fea29ee60a1f78d5
+SHA1: 0547257752f882fbccbf6f55e6320a3d2855512d
+SHA256: ead238c8155148b6e697ad86cce24abf14fdb64088f3e0d5dfc931c7361d98fc
+Section: utils
+Priority: optional
+Homepage: https://github.com/Tavo78ok/argos-usb-repair
+Description: Herramienta de reparación de memorias USB para ArgOS
+ ArgOS USB Repair es una aplicación GTK4/libadwaita para detectar,
+ diagnosticar y reparar memorias USB desde un entorno gráfico.
+ .
+ Funciones:
+  - Detección automática de dispositivos USB (lsblk)
+  - Verificación de sistema de archivos (fsck)
+  - Escaneo de sectores defectuosos (badblocks)
+  - Información de estado del hardware (hdparm)
+  - Gestión de particiones (fdisk/parted)
+  - Formateo: FAT32, exFAT, NTFS, ext4, ext3
+  - Limpieza segura con dd (escritura de ceros)
+  - Terminal de salida en tiempo real
+
 Package: grabador-openargentos
 Version: 1.1.0
 Architecture: all
