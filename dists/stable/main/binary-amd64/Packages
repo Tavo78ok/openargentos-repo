@@ -308,6 +308,37 @@ Description: Grabador de pantalla para OpenArgentOS
  con ffmpeg (x11grab). Incluye cuenta regresiva, temas claro/oscuro,
  icono de bandeja y controles MPRIS.
 
+Package: openargentos-kernel-manager
+Version: 0.3
+Architecture: all
+Maintainer: OpenArgentOS <dev@openargentos.example>
+Installed-Size: 320
+Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, pkexec | policykit-1, polkitd | policykit-1, dpkg, util-linux
+Recommends: dkms
+Filename: pool/main/openargentos-kernel-manager_0.3_all.deb
+Size: 46092
+MD5sum: e991dae5fb9f9c8586e906a0925f98b7
+SHA1: b3c11f6badd9cbf70437530754d5911c9552a1b8
+SHA256: e98110735a9b31b908db3f018cb15898c5992b344d626a59d947ca1f5034a6b2
+Section: admin
+Priority: optional
+Homepage: https://openargentos.example
+Description: OpenArgentOS Kernel Manager
+ Gestor gráfico para diagnóstico, instalación, eliminación y
+ configuración de kernels de Linux en distribuciones basadas en
+ Debian.
+ .
+ Funciones:
+  - Detección de kernels instalados y en ejecución
+  - Instalación desde repositorio estable o backports
+  - Eliminación de kernels alternativos (protege el activo)
+  - Selección de kernel por defecto en GRUB
+  - Regeneración de initramfs y menú de GRUB
+  - Consulta y reconstrucción de módulos DKMS
+ .
+ Las operaciones administrativas usan pkexec (Polkit) y quedan
+ registradas en ~/.local/state/openargentos-kernel-manager/.
+
 Package: openargentos-usb-studio
 Version: 1.1.2
 Architecture: all
