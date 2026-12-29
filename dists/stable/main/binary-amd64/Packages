@@ -253,6 +253,33 @@ Description: Gestor visual de repositorios externos para ArgentOS
  habilitado un repositorio, permite buscar e instalar paquetes
  directamente desde la misma interfaz con apt-get.
 
+Package: argentos-security
+Version: 1.1.2.1-1
+Architecture: all
+Maintainer: Tavo78ok <tavo78ok@openargentos.org>
+Installed-Size: 124
+Depends: python3 (>= 3.10),
+         python3-gi,
+         gir1.2-gtk-4.0,
+         gir1.2-adw-1,
+         clamav,
+         clamav-freshclam,
+         pkexec | policykit-1
+Recommends: clamav-daemon
+Filename: pool/main/argentos-security_1.1.2.1-1_all.deb
+Size: 14416
+MD5sum: 6a5778e7013d48d43e7c1347d0170955
+SHA1: a6593a1caec4b946efbef1c2c7e922d61d8c5e49
+SHA256: 29b1180e524e7dfeea5c493864b3fc5c39245b7e01fa14c1498f9b89d8bd384c
+Section: utils
+Priority: optional
+Homepage: https://github.com/Tavo78ok/argentos-security
+Description: Antivirus para OpenArgentOS (frontend ClamAV)
+ ArgentOS Security es una interfaz gráfica GTK4/libadwaita para el
+ motor antivirus ClamAV. Permite realizar escaneos rápidos o completos,
+ gestionar archivos en cuarentena, revisar el historial y configurar
+ exclusiones.
+
 Package: argos-sd-unlocker
 Version: 1.2.0
 Architecture: all
