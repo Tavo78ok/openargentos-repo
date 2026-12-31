@@ -231,16 +231,16 @@ Description: Argent Video v1.4 - Reproductor moderno GTK4/libadwaita
  Incluye historial, favoritos, pantalla completa y atajos de teclado.
 
 Package: argentos-extrepo-manager
-Version: 1.2.2
+Version: 1.2.3
 Architecture: all
 Maintainer: ArgentOS Team <el-tavo78@hotmail.com>
 Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, extrepo, polkitd | policykit-1
 Recommends: extrepo-offline-data, apt (>= 1.4)
-Filename: pool/main/argentos-extrepo-manager_1.2.2_all.deb
-Size: 60940
-MD5sum: b0b1854af4e24326a7b8c49ea311af05
-SHA1: 1d066c014f17667de345011248537d9db19aac5a
-SHA256: 328bdcbd0de3abe027a659705f45a3234c1ab88fd3f9896715b819defb704c38
+Filename: pool/main/argentos-extrepo-manager_1.2.3_all.deb
+Size: 206588
+MD5sum: 5f51eb1c22d3fc5a92af55892ab02bba
+SHA1: 2c9cc645c1cba37d81ee2848c4097997a1c747d6
+SHA256: 3a0a43bafaf99e11e338f847529c453602770292219bca6bbbae3068703357a9
 Section: admin
 Priority: optional
 Homepage: https://github.com/Tavo78ok/argentos-extrepo-manager
