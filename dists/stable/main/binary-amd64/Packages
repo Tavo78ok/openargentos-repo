@@ -237,10 +237,10 @@ Maintainer: ArgentOS Team <el-tavo78@hotmail.com>
 Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, extrepo, polkitd | policykit-1
 Recommends: extrepo-offline-data, apt (>= 1.4)
 Filename: pool/main/argentos-extrepo-manager_1.2.2_all.deb
-Size: 14040
-MD5sum: 40342b47110f1a37e42b56bcac2e1440
-SHA1: af13087d4d5cfa11b812200f0adabcd0e51d2387
-SHA256: 6e203fa56aa171426d83ba8002d27681bf43bb7f07fa96cc2f74b83de0ca84c6
+Size: 60940
+MD5sum: b0b1854af4e24326a7b8c49ea311af05
+SHA1: 1d066c014f17667de345011248537d9db19aac5a
+SHA256: 328bdcbd0de3abe027a659705f45a3234c1ab88fd3f9896715b819defb704c38
 Section: admin
 Priority: optional
 Homepage: https://github.com/Tavo78ok/argentos-extrepo-manager
