@@ -254,10 +254,10 @@ Description: Gestor visual de repositorios externos para ArgentOS
  directamente desde la misma interfaz con apt-get.
 
 Package: argentos-security
-Version: 1.1.2.1-1
+Version: 1.1.2.1-3
 Architecture: all
 Maintainer: Tavo78ok <tavo78ok@openargentos.org>
-Installed-Size: 124
+Installed-Size: 268
 Depends: python3 (>= 3.10),
          python3-gi,
          gir1.2-gtk-4.0,
@@ -266,11 +266,11 @@ Depends: python3 (>= 3.10),
          clamav-freshclam,
          pkexec | policykit-1
 Recommends: clamav-daemon
-Filename: pool/main/argentos-security_1.1.2.1-1_all.deb
-Size: 14416
-MD5sum: 6a5778e7013d48d43e7c1347d0170955
-SHA1: a6593a1caec4b946efbef1c2c7e922d61d8c5e49
-SHA256: 29b1180e524e7dfeea5c493864b3fc5c39245b7e01fa14c1498f9b89d8bd384c
+Filename: pool/main/argentos-security_1.1.2.1-3_all.deb
+Size: 57012
+MD5sum: 6f1a305df331dc52aca2a36b86fc1e1e
+SHA1: 1e5e981ecdf3d09b4ccde11409d00396d0000822
+SHA256: 26bd730cc710d9d66b56b30dff54415e5644e695950e40ddb06d8e3affebf170
 Section: utils
 Priority: optional
 Homepage: https://github.com/Tavo78ok/argentos-security
